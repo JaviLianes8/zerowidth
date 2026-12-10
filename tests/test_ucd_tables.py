@@ -44,6 +44,11 @@ def test_snapshot_files_match_the_manifest_and_one_version() -> None:
     for name, entry in MANIFEST.items():
         data = (UCD / name).read_bytes()
         assert (len(data), hashlib.sha256(data).hexdigest()) == (entry["size"], entry["sha256"])
+        assert entry["revision"] == "Unicode 18.0.0"
+        assert entry["url"].startswith("https://www.unicode.org/Public/18.0.0/")
+        if name == "UnicodeData.txt":
+            # The master character records have no header; the URL and digest pin them.
+            continue
         head = data[:600].decode("utf-8")
         assert re.search(r"(-18\.0\.0\.txt|Version: 18\.0)", head), name
 

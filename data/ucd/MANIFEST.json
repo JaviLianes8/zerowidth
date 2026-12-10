@@ -115,5 +115,23 @@
     "size": 671655,
     "sha256": "8f3735cda1f92a779d78af67cf86066bb1f07143dc22f2ac29394d9bc57ab21a",
     "licence": "Unicode License v3 (https://www.unicode.org/license.txt), see LICENSE-UNICODE"
+  },
+  "UnicodeData.txt": {
+    "title": "Unicode Character Database 18.0.0, UnicodeData.txt",
+    "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt",
+    "revision": "Unicode 18.0.0",
+    "fetched": "2026-10-18",
+    "size": 2243593,
+    "sha256": "0736451de439ae7baf1425136617da495e09ee5afbe6e394374db7009ea08950",
+    "licence": "Unicode License v3 (https://www.unicode.org/license.txt), see LICENSE-UNICODE"
+  },
+  "BidiCharacterTest.txt": {
+    "title": "Unicode Character Database 18.0.0, BidiCharacterTest.txt (UAX #9 conformance test)",
+    "url": "https://www.unicode.org/Public/18.0.0/ucd/BidiCharacterTest.txt",
+    "revision": "Unicode 18.0.0",
+    "fetched": "2026-10-18",
+    "size": 6880771,
+    "sha256": "045b24d2c8ab066951bd32fe8c6b4de34647f72b5b1c7df0265f24ab53573e01",
+    "licence": "Unicode License v3 (https://www.unicode.org/license.txt), see LICENSE-UNICODE"
   }
 }

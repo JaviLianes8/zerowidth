@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "zerowidth"
-version = "0.2.0"
+version = "1.0.0"
 description = "Detect, reveal and strip zero-width, bidi and other invisible characters, keeping emoji and words intact"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -19,12 +19,10 @@ keywords = [
     "bidi",
     "trojan-source",
     "sanitize",
-    "homoglyph",
     "emoji",
-    "steganography",
 ]
 classifiers = [
-    "Development Status :: 4 - Beta",
+    "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Developers",
     "Environment :: Console",
     "Operating System :: OS Independent",
@@ -50,7 +48,7 @@ zerowidth = "zerowidth._cli:main"
 
 [project.urls]
 Homepage = "https://lianes8studio.com"
-Repository = "https://github.com/JaviLianes8/zerowidth"
+Source = "https://github.com/JaviLianes8/zerowidth"
 Issues = "https://github.com/JaviLianes8/zerowidth/issues"
 Changelog = "https://github.com/JaviLianes8/zerowidth/blob/main/CHANGELOG.md"
 LinkedIn = "https://www.linkedin.com/in/jlianes/"
@@ -60,7 +58,8 @@ Funding = "https://buymeacoffee.com/jlianesglrs"
 # The Unicode data files are fetched locally and never shipped; only their manifest is.
 include = [
     "src",
-    "tests",
+    "GUIDE.md",
+    "scripts/ucd_files.py",
     "scripts/gen_ucd_tables.py",
     "scripts/fetch_upstream.py",
     "data/ucd/MANIFEST.json",

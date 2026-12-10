@@ -1,8 +1,4 @@
-"""unpaired_bidi: the matching rules of UAX #9 (X6a, X7, X8), vectors written by hand.
-
-The Trojan Source shapes follow the examples of https://trojansource.codes/trojan-source.pdf
-(an override or isolate opened inside a comment or string and never closed).
-"""
+"""Hand-written paragraph and pairing cases for UAX #9 (X6a, X7, X8)."""
 
 from __future__ import annotations
 
@@ -19,13 +15,13 @@ def where(text: str) -> list[tuple[int, int]]:
 
 
 def test_balanced_text_is_clean() -> None:
-    assert where(f"a{RLO}b{PDF}c {LRI}d{PDI} {RLE}{LRI}x{PDI}{PDF}") == []
+    assert where(f"Label: {RLI}\u0646\u0647{PDI} ({LRE}12{PDF})") == []
     assert where("no controls at all") == []
 
 
-def test_commenting_out_shape_reports_the_open_isolates() -> None:
-    line = f"/*{RLO} }} {LRI}if (isAdmin){PDI} {LRI} begin admins only */\n"
-    assert where(line) == [(2, 0x202E), (21, 0x2066)]
+def test_open_isolate_in_a_caption_ends_with_the_paragraph() -> None:
+    caption = f"Label: {RLI}\u0646\u0647\n"
+    assert where(caption) == [(7, 0x2067)]
 
 
 def test_every_opener_left_open_is_reported() -> None:
@@ -73,4 +69,4 @@ def test_findings_are_typed_and_sorted() -> None:
 
 def test_rejects_non_strings() -> None:
     with pytest.raises(TypeError):
-        unpaired_bidi(b"\xe2\x80\xae")  # type: ignore[arg-type]
+        unpaired_bidi(b"caption")  # type: ignore[arg-type]

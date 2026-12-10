@@ -50,17 +50,17 @@ def test_wheel_installs_and_the_script_works(tmp_path: Path) -> None:
     assert installed.returncode == 0, installed.stderr.decode(errors="replace")
     assert script.is_file()
 
-    text = f"ok\nhe\u200bllo {FAMILY}\n\u202eevil\n".encode()
+    text = f"ok\nhe\u200bllo {FAMILY}\n\u2067caption\n".encode()
     done = _run([str(script), "check", "--keep-emoji"], text)
     assert done.returncode == 1
     assert done.stdout.decode().splitlines() == [
         "<stdin>:2:3: U+200B ZERO WIDTH SPACE (zero-width)",
-        "<stdin>:3:1: U+202E RIGHT-TO-LEFT OVERRIDE (bidi)",
+        "<stdin>:3:1: U+2067 RIGHT-TO-LEFT ISOLATE (bidi)",
     ]
     done = _run([str(script), "strip", "--keep-emoji"], text)
-    assert (done.returncode, done.stdout) == (0, f"ok\nhello {FAMILY}\nevil\n".encode())
+    assert (done.returncode, done.stdout) == (0, f"ok\nhello {FAMILY}\ncaption\n".encode())
     done = _run([str(script), "check", "--bidi"], text)
-    assert done.stdout == b"<stdin>:3:1: U+202E RIGHT-TO-LEFT OVERRIDE (unpaired bidi)\n"
+    assert done.stdout == b"<stdin>:3:1: U+2067 RIGHT-TO-LEFT ISOLATE (unpaired bidi)\n"
     done = _run([str(python), "-m", "zerowidth", "reveal"], "a\u2060b\r\n".encode())
     assert done.stdout == b"a<U+2060>b\r\n"
     failed = _run([str(script), "check"], b"\xff")

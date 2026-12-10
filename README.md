@@ -2,8 +2,8 @@
 
 Detect, reveal and strip zero-width and invisible characters in text: zero-width spaces
 and joiners, bidi controls, tag characters, variation selectors, fillers and every other
-default-ignorable or format character of Unicode 18.0, with emoji and real words kept
-intact when you ask.
+default-ignorable character or non-visible format character of Unicode 18.0. Options
+keep recognised emoji sequences and joiners used in words.
 
 ## Install
 
@@ -37,7 +37,7 @@ strip_invisible("line one\tword\r\nline two")  # -> 'line one\tword\r\nline two'
 string, the code point, its kind, and `char`, `label` and `name` helpers.
 
 ```python
-item = scan("file\u202etxt.exe")[0]
+item = scan("Line\u202e \u0646\u0647\u202c")[0]
 (item.index, item.label, item.kind, item.name)  # -> (4, 'U+202E', 'bidi', 'RIGHT-TO-LEFT OVERRIDE')
 ```
 
@@ -54,8 +54,8 @@ Every hidden character belongs to exactly one kind:
 | `format` | any other format character (soft hyphen, invisible math operators, ...) |
 | `ignorable` | any other default-ignorable code point, reserved ones included |
 
-Every function takes `kinds=` to act on some kinds only, for example to deal with bidi
-controls and nothing else:
+`scan`, `find_invisible`, `has_invisible`, `strip_invisible` and `reveal` accept
+`kinds=` to select which kinds to process:
 
 ```python
 strip_invisible("a\u200bb\u202ec", kinds={"bidi"}) == "a\u200bbc"  # -> True
@@ -91,8 +91,8 @@ has_invisible("\u200b", broad=False)  # -> True
 part of an emoji sequence (the UTS #51 grammar), and still reports the ones that are not.
 The rule is strict on purpose: a selector must follow a character that has an emoji
 variation sequence (a digit, `#` or `*` only inside a keycap), a tag sequence must be one
-of the recommended (RGI) subdivision flags, England, Scotland or Wales, and selectors from
-the supplementary block, a known way to hide bytes behind an emoji, never count.
+of the recommended (RGI) subdivision flags: England, Scotland or Wales. Selectors from
+the supplementary block are outside the emoji preservation rules.
 
 ```python
 family = "\U0001f468\u200d\U0001f469\u200d\U0001f467"
@@ -112,18 +112,18 @@ strip_invisible(persian, keep_joiners=True) == persian  # -> True
 strip_invisible("a\u200cb", keep_joiners=True)  # -> 'ab'
 ```
 
-### Trojan Source
+### Bidirectional pairing
 
-`unpaired_bidi` returns the bidi controls left open at the end of a paragraph (or of
-the text) and the closers that close nothing, matched the way UAX #9 does; an embedding
-that a PDI cuts short is reported too, since it never got its PDF. Those are the controls
-that make code or text display in a different order than it reads.
+`unpaired_bidi` reports directional formatting controls that remain open when a
+paragraph ends, or closers without a matching opener. It checks pairing, not visual
+order. An embedding cut short by an isolate closer is also reported if its own
+closer is missing.
 
 ```python
 from zerowidth import unpaired_bidi
 
-source = "/*\u202e } \u2066if (admin)\u2069 \u2066 */\n"
-[f.label for f in unpaired_bidi(source)]  # -> ['U+202E', 'U+2066']
+caption = "Label: \u2067\u0646\u0647\n"
+[f.label for f in unpaired_bidi(caption)]  # -> ['U+2067']
 ```
 
 ## Command line
@@ -139,8 +139,9 @@ Every command takes `--narrow`, `--keep-emoji`, `--keep-joiners` and `--kind KIN
 (repeatable); `check --bidi` takes none of them. Input is read as UTF-8 bytes and output
 written as UTF-8 bytes. Lines end at CR LF, CR or LF and columns count code points from 1.
 Files are named one by one (the tool does not expand wildcards). Exit status: `check`
-gives 0 when nothing is found and 1 when something is, `strip` and `reveal` give 0, and
-every command gives 2 on a usage or input error. `python -m zerowidth` works too.
+gives 0 when nothing is found and 1 when something is. `strip` and `reveal` give 0 on
+success. All commands give 1 if the output reader closes early, 2 on a usage or input
+error, and 130 on keyboard interruption. `python -m zerowidth` works too.
 
 ## Why
 
@@ -163,8 +164,10 @@ library with them skip until then.
 
 ## License
 
-MIT. See [LICENSE](LICENSE). The generated tables derive from Unicode data, distributed
-under the Unicode License v3: see [LICENSE-UNICODE](LICENSE-UNICODE).
+MIT. See [LICENSE](https://github.com/JaviLianes8/zerowidth/blob/main/LICENSE). The generated tables derive from Unicode data, distributed
+under the Unicode License v3: see [LICENSE-UNICODE](https://github.com/JaviLianes8/zerowidth/blob/main/LICENSE-UNICODE).
+
+[Usage guide](https://github.com/JaviLianes8/zerowidth/blob/main/GUIDE.md) | [Changelog](https://github.com/JaviLianes8/zerowidth/blob/main/CHANGELOG.md)
 
 ## Links
 

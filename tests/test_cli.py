@@ -208,3 +208,16 @@ def test_cli_stops_when_output_does_not_progress(limit: int | None) -> None:
     assert status == 1
     assert output.data == b""
     assert output.calls == 1
+
+
+@pytest.mark.parametrize("reply", [True, 1.0, "1"])
+def test_cli_rejects_an_invalid_write_count(reply: object) -> None:
+    class InvalidWriter(LimitedWriter):
+        def write(self, data: ReadableBuffer, /) -> int:
+            self.calls += 1
+            return cast(int, reply)
+
+    output = InvalidWriter(1)
+    status = main(["strip"], stdin=io.BytesIO("café".encode()), stdout=cast(BinaryIO, output))
+    assert status == 1
+    assert output.calls == 1

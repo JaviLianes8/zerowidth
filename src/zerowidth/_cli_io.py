@@ -60,7 +60,7 @@ class Output:
         try:
             while pending:
                 written = self.stream.write(pending)
-                if written is None or not 0 < written <= len(pending):
+                if type(written) is not int or not 0 < written <= len(pending):
                     self.lost = True
                     break
                 pending = pending[written:]

@@ -1,0 +1,65 @@
+{
+  "tr39-34.html": {
+    "title": "UTS #39 Unicode Security Mechanisms, revision 34 (Unicode 18.0.0, 2026-08-27)",
+    "url": "https://www.unicode.org/reports/tr39/tr39-34.html",
+    "revision": "34",
+    "fetched": "2026-10-18",
+    "size": 138281,
+    "sha256": "aba0abe1891b47c98acd65e91153ca9352473d7ea1ae4b03b6686d22c656f87c",
+    "licence": "Unicode Terms of Use (https://www.unicode.org/copyright.html)"
+  },
+  "tr51-31.html": {
+    "title": "UTS #51 Unicode Emoji, revision 31 (Emoji 18.0, 2026-08-28)",
+    "url": "https://www.unicode.org/reports/tr51/tr51-31.html",
+    "revision": "31",
+    "fetched": "2026-10-18",
+    "size": 207223,
+    "sha256": "a12a8c986f50b97c2d82cbdabfe18928ac16375e74b6eb61b54654e132966658",
+    "licence": "Unicode Terms of Use (https://www.unicode.org/copyright.html)"
+  },
+  "tr9-52.html": {
+    "title": "UAX #9 Unicode Bidirectional Algorithm, revision 52 (Unicode 18.0.0, 2026-09-01)",
+    "url": "https://www.unicode.org/reports/tr9/tr9-52.html",
+    "revision": "52",
+    "fetched": "2026-10-18",
+    "size": 188933,
+    "sha256": "3c281b38800bad85b16bf3a169b8cb693d8a2dbceb60903feb26e68a2659ee8a",
+    "licence": "Unicode Terms of Use (https://www.unicode.org/copyright.html)"
+  },
+  "tr31-45.html": {
+    "title": "UAX #31 Unicode Identifiers and Syntax, revision 45 (Unicode 18.0.0, 2026-09-01)",
+    "url": "https://www.unicode.org/reports/tr31/tr31-45.html",
+    "revision": "45",
+    "fetched": "2026-10-18",
+    "size": 151014,
+    "sha256": "a7bfeb8e9622c5b8bb17a3f9937bd80f154b9eab6987cbf4f6fec382c83ec0f7",
+    "licence": "Unicode Terms of Use (https://www.unicode.org/copyright.html)"
+  },
+  "tr55-5.html": {
+    "title": "UTS #55 Unicode Source Code Handling, revision 5 (2024-01-29)",
+    "url": "https://www.unicode.org/reports/tr55/tr55-5.html",
+    "revision": "5",
+    "fetched": "2026-10-18",
+    "size": 187158,
+    "sha256": "e99fa8594286dff7eb0808c082c457730962708ac4a981c76ee4335ccdebd5f6",
+    "licence": "Unicode Terms of Use (https://www.unicode.org/copyright.html)"
+  },
+  "BidiReference.java": {
+    "title": "Java reference implementation of UAX #9 (UBA 8.0.0 and later), BidiReference.java",
+    "url": "https://www.unicode.org/Public/PROGRAMS/BidiReferenceJava/BidiReference.java",
+    "revision": "Last-Modified 2017-07-07",
+    "fetched": "2026-10-18",
+    "size": 51454,
+    "sha256": "5e64b9c3e13e68e7712e33e222456e6e02f1e6b585123cb5707f6cfd0926973c",
+    "licence": "Unicode Terms of Use (https://www.unicode.org/copyright.html)"
+  },
+  "BidiPBAReference.java": {
+    "title": "Java reference implementation of UAX #9, paired bracket part, BidiPBAReference.java",
+    "url": "https://www.unicode.org/Public/PROGRAMS/BidiReferenceJava/BidiPBAReference.java",
+    "revision": "Last-Modified 2017-07-07",
+    "fetched": "2026-10-18",
+    "size": 18148,
+    "sha256": "a899dde8c0cfc841135cc91e48a3c8050598a4b0130fa7c6d5e2524984bbc832",
+    "licence": "Unicode Terms of Use (https://www.unicode.org/copyright.html)"
+  }
+}

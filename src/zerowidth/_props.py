@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from bisect import bisect_right
+from collections.abc import Iterator
 
 from . import _ucd_data as data
 
@@ -51,6 +52,18 @@ _STARTS, _CODES = _decode(data.RUNS)
 def prop(cp: int) -> int:
     """Return the packed property code of code point ``cp`` (see scripts/gen_ucd_tables.py)."""
     return _CODES[bisect_right(_STARTS, cp) - 1]
+
+
+def runs() -> Iterator[tuple[int, int, int]]:
+    """Yield ``(first, last, code)`` for every run of code points sharing one property code."""
+    ends = [*_STARTS[1:], 0x110000]
+    for first, end, code in zip(_STARTS, ends, _CODES, strict=True):
+        yield first, end - 1, code
+
+
+def code_points(mask: int) -> list[int]:
+    """Return, in order, every code point whose property code has a bit of ``mask`` set."""
+    return [cp for first, last, code in runs() if code & mask for cp in range(first, last + 1)]
 
 
 def joining(code: int) -> int:

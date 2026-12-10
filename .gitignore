@@ -11,6 +11,7 @@ dist/
 .coverage
 htmlcov/
 
-# Unicode data files, fetched locally by scripts/fetch_upstream.py; only the manifest is tracked.
-data/ucd/*
-!data/ucd/MANIFEST.json
+# Upstream files, fetched locally by scripts/fetch_upstream.py; only the manifests are tracked.
+data/**
+!data/*/
+!data/*/MANIFEST.json

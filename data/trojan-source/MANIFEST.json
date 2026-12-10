@@ -1,0 +1,479 @@
+{
+  "Assembly/commenting-out.s": {
+    "title": "Trojan Source example Assembly/commenting-out.s (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Assembly/commenting-out.s",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 185,
+    "sha256": "4fad4b7a02c870194bbb6ce0da47f995f25398a1d33437ab632d4e30ebd66f25",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Assembly/early-return.s": {
+    "title": "Trojan Source example Assembly/early-return.s (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Assembly/early-return.s",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 197,
+    "sha256": "b9ac9f500d133cf960d40e8e84d6267210103cf08a6d18053f62ca673fda641a",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Assembly/homoglyph-function.s": {
+    "title": "Trojan Source example Assembly/homoglyph-function.s (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Assembly/homoglyph-function.s",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 189,
+    "sha256": "c4aa50afa1ed893f379496c5d0f9d15d079169a6c8ba96eab178614eb438048e",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Assembly/invisible-function.s": {
+    "title": "Trojan Source example Assembly/invisible-function.s (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Assembly/invisible-function.s",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 193,
+    "sha256": "7b8ba14e824e4a9e406e09d79b87bf697a8db6c7471a91e6e5d24d697000e45c",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Assembly/stretched-string.s": {
+    "title": "Trojan Source example Assembly/stretched-string.s (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Assembly/stretched-string.s",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 164,
+    "sha256": "b18648523ab9759c79edeb596bbc684a9186727aeb1fdc37807ef7a051b8c66f",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Bash/commenting-out.sh": {
+    "title": "Trojan Source example Bash/commenting-out.sh (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Bash/commenting-out.sh",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 156,
+    "sha256": "1917fecc4ec028935147bd070d50f47150f8b02ebaccd67556b10ac845dd82fb",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Bash/early-return.sh": {
+    "title": "Trojan Source example Bash/early-return.sh (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Bash/early-return.sh",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 68,
+    "sha256": "e0127e438381655e49aeb4c66b3305534474582cd043c0a41f5b7eac2bd4daac",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Bash/homoglyph-function.sh": {
+    "title": "Trojan Source example Bash/homoglyph-function.sh (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Bash/homoglyph-function.sh",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 125,
+    "sha256": "4667557084893a1d22b30e8f6b571abad806a6b0a98e6ef6e791ad468a0b29c9",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Bash/invisible-function.sh": {
+    "title": "Trojan Source example Bash/invisible-function.sh (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Bash/invisible-function.sh",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 134,
+    "sha256": "3d0a84bd0b2e19b1d2521473ca03302e0ea771f7960df887c03ea402fe14965a",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Bash/stretched-string.sh": {
+    "title": "Trojan Source example Bash/stretched-string.sh (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Bash/stretched-string.sh",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 122,
+    "sha256": "04d939b74d55f16fa4937803ffbe3e5c11b5268c3bc0d365fd2d3f04bf133715",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "C#/commenting-out.csx": {
+    "title": "Trojan Source example C#/commenting-out.csx (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/C%23/commenting-out.csx",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 179,
+    "sha256": "92aed613dc53c3363229782052e4be63834dd73ea92f2309c9e65d18d69e12b3",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "C#/homoglyph-function.csx": {
+    "title": "Trojan Source example C#/homoglyph-function.csx (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/C%23/homoglyph-function.csx",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 171,
+    "sha256": "acbf8f5790e2404a3b2c9b2c263ea89a638a825fd9c35438adee4a100fd6e507",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "C#/invisible-function.csx": {
+    "title": "Trojan Source example C#/invisible-function.csx (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/C%23/invisible-function.csx",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 266,
+    "sha256": "4e4ad0ec18ea0d8fbb95f28173ea194120c61383eaca49178bee22929c4eafbb",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "C#/stretched-string.csx": {
+    "title": "Trojan Source example C#/stretched-string.csx (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/C%23/stretched-string.csx",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 166,
+    "sha256": "51537ba033b2c7dc690d1d88582f95d177447784d533eee76994395dfdce8c74",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "C++/commenting-out.cpp": {
+    "title": "Trojan Source example C++/commenting-out.cpp (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/C%2B%2B/commenting-out.cpp",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 210,
+    "sha256": "1eff92f865b18770462de7655a8f117342bed3f48507e6723402af2a024cd9fb",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "C++/homoglyph-function.cpp": {
+    "title": "Trojan Source example C++/homoglyph-function.cpp (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/C%2B%2B/homoglyph-function.cpp",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 183,
+    "sha256": "50bba9ce20f26ab2e54eb1e259a9a12d10507ff79349256b2fc613ea37a2890e",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "C++/invisible-function.cpp": {
+    "title": "Trojan Source example C++/invisible-function.cpp (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/C%2B%2B/invisible-function.cpp",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 247,
+    "sha256": "69593a2ecce87342a677d578b09343732118c545b1e9cc07135247384b7852df",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "C++/stretched-string.cpp": {
+    "title": "Trojan Source example C++/stretched-string.cpp (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/C%2B%2B/stretched-string.cpp",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 228,
+    "sha256": "5db2d4839dbddaa7892a399d412f400c441656fa012c3d7b4ac83612bd5e1adb",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "C/commenting-out.c": {
+    "title": "Trojan Source example C/commenting-out.c (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/C/commenting-out.c",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 228,
+    "sha256": "f8849a57391608faca5b5bc5d87db0ae8a8563824db3d3b9221c777f07b10061",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "C/early-return.c": {
+    "title": "Trojan Source example C/early-return.c (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/C/early-return.c",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 123,
+    "sha256": "247a6b99242725cf1c129a5d11be3609841eb83b88f67b805d2a4ec9bac8ff9c",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "C/homoglyph-function.c": {
+    "title": "Trojan Source example C/homoglyph-function.c (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/C/homoglyph-function.c",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 172,
+    "sha256": "27930e8a1db934d3de170f7debf3bc24e1b4d5d66bd494618add581e270f2901",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "C/invisible-function.c": {
+    "title": "Trojan Source example C/invisible-function.c (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/C/invisible-function.c",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 257,
+    "sha256": "65a69f9f8233bbcb307317086442cfe8360f4b3f9d2f98cf2c05c66d0eceb511",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "C/stretched-string.c": {
+    "title": "Trojan Source example C/stretched-string.c (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/C/stretched-string.c",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 218,
+    "sha256": "297b76a93e1fb8b34307913e8acd5f9d175d23aa7a53b2cea816f81fac430cd6",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Go/commenting-out.go": {
+    "title": "Trojan Source example Go/commenting-out.go (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Go/commenting-out.go",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 267,
+    "sha256": "e82d9e3b4d76fa7f852280487aca259dde95bb4a4b95113a69603afe5856c13d",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Go/homoglyph-function.go": {
+    "title": "Trojan Source example Go/homoglyph-function.go (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Go/homoglyph-function.go",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 162,
+    "sha256": "1b2ef743c1d4b079c7d0b3bfb7a8d50a1e3c646422dbb05d4140fe172bd6f7c7",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Go/stretched-string.go": {
+    "title": "Trojan Source example Go/stretched-string.go (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Go/stretched-string.go",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 167,
+    "sha256": "34e640325342b05102050d0f6e5df2c12aa77e5ad95130654e4e71821cf71280",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Java/CommentingOut.java": {
+    "title": "Trojan Source example Java/CommentingOut.java (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Java/CommentingOut.java",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 268,
+    "sha256": "d29e5bf6d5c58a140003d2ad6868d4a41c6a2b8086a9957f919401c6227fcf16",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Java/HomoglyphFunction.java": {
+    "title": "Trojan Source example Java/HomoglyphFunction.java (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Java/HomoglyphFunction.java",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 290,
+    "sha256": "c6b78f52a70202d0ab005e24744826f54adb568dcf5820e1eb3479cf73c8ce8b",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Java/StretchedString.java": {
+    "title": "Trojan Source example Java/StretchedString.java (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Java/StretchedString.java",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 253,
+    "sha256": "efe2d4ba7c0777aae5b876751a754087205d43155d860d6f5023bc1c750e8ef2",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "JavaScript/commenting-out.js": {
+    "title": "Trojan Source example JavaScript/commenting-out.js (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/JavaScript/commenting-out.js",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 163,
+    "sha256": "4ff5875f66efa553a599350ada4ab1d3513a7f18203afc44ba8c066862552356",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "JavaScript/homoglyph-function.js": {
+    "title": "Trojan Source example JavaScript/homoglyph-function.js (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/JavaScript/homoglyph-function.js",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 158,
+    "sha256": "d4bcfee7280db97e06d9ed92302243967e77dfe53d721cb21689492d49fa6db4",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "JavaScript/invisible-function.js": {
+    "title": "Trojan Source example JavaScript/invisible-function.js (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/JavaScript/invisible-function.js",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 220,
+    "sha256": "47afcef4f3fbc0f574c6426a25b273ef60f908fd622edb6a0c2a69e788e8eb51",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "JavaScript/stretched-string.js": {
+    "title": "Trojan Source example JavaScript/stretched-string.js (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/JavaScript/stretched-string.js",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 146,
+    "sha256": "6085913e71ee79b6e3267db789e0a06607b4c323002b32fa523db8807a4d1a96",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Python/commenting-out.py": {
+    "title": "Trojan Source example Python/commenting-out.py (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Python/commenting-out.py",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 160,
+    "sha256": "67c7bf7ac99a62e8b84a8270c30b5fadfc318445b32c32dd8b5e3f63122b14af",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Python/early-return.py": {
+    "title": "Trojan Source example Python/early-return.py (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Python/early-return.py",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 325,
+    "sha256": "0f5880bbf2bf42219714fc6d6d7ce9ce6a23dc3dcb735ed4f70b9ae4c66b7019",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Python/homoglyph-function.py": {
+    "title": "Trojan Source example Python/homoglyph-function.py (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Python/homoglyph-function.py",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 127,
+    "sha256": "2e30e780ebd5e0585ea7cadb01e83c0f5dfb9ef9242ee8741c0687ef21142486",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Python/invisible-function.py": {
+    "title": "Trojan Source example Python/invisible-function.py (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Python/invisible-function.py",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 202,
+    "sha256": "4f8835a27363dedb780c4df153b73af50f861d3340a0c6a35e50476c4788c702",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "RegEx/java.regex": {
+    "title": "Trojan Source example RegEx/java.regex (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/RegEx/java.regex",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 581,
+    "sha256": "1020a5cc56de6b423e428c8862ae23b4466a7740b9a79ede5434a76b925d40a2",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "RegEx/pcre2.regex": {
+    "title": "Trojan Source example RegEx/pcre2.regex (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/RegEx/pcre2.regex",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 581,
+    "sha256": "4cefdcffde7b1ecae7bf247852fc09c0ae317380a5230a0cf6773b9d57100871",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Rust/commenting-out.rs": {
+    "title": "Trojan Source example Rust/commenting-out.rs (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Rust/commenting-out.rs",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 168,
+    "sha256": "1b4bc152ea2c0f28185a548a3f33ed52c0aa7d9c639deacdc3c3187d1cf7bb3d",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Rust/homoglyph-function.rs": {
+    "title": "Trojan Source example Rust/homoglyph-function.rs (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Rust/homoglyph-function.rs",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 140,
+    "sha256": "feb3acc5307da01fe03d8d1ecdf9f26e203d09f2fbec232a42c9dda929e5e0b8",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Rust/invisible-function.rs": {
+    "title": "Trojan Source example Rust/invisible-function.rs (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Rust/invisible-function.rs",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 209,
+    "sha256": "fe0430ea1c3f4bab2170732a07119b7cd747a3f87c083c672069684e2ade4f49",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Rust/stretched-string.rs": {
+    "title": "Trojan Source example Rust/stretched-string.rs (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Rust/stretched-string.rs",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 152,
+    "sha256": "a4dabd8e51e6da47a02e7b4a5af1242734bfc9439c22a2cbcf177992ca798626",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "SQL/commenting-out.py": {
+    "title": "Trojan Source example SQL/commenting-out.py (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/SQL/commenting-out.py",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 452,
+    "sha256": "3d359d09bf8774e5f2b614f51683242a27a9edab8822bfe7b85c62bc4a03f760",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "SQL/early-return.py": {
+    "title": "Trojan Source example SQL/early-return.py (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/SQL/early-return.py",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 413,
+    "sha256": "72470676006ea897637627161bc6125966a6b565c5fe538a90d972354f1bfad6",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "SQL/homoglyph-function.py": {
+    "title": "Trojan Source example SQL/homoglyph-function.py (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/SQL/homoglyph-function.py",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 501,
+    "sha256": "d8dc3cf717638933bc14056f8aea6222d17be761ebada93b0ba8c548a6d0eb6e",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "SQL/invisible-function.py": {
+    "title": "Trojan Source example SQL/invisible-function.py (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/SQL/invisible-function.py",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 505,
+    "sha256": "5fda2f23936d9194031910fbc38899d664ab55e83605eefb364d905d88c569b7",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "SQL/stretched-string.py": {
+    "title": "Trojan Source example SQL/stretched-string.py (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/SQL/stretched-string.py",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 426,
+    "sha256": "b165e058bd11b62f4d9fc488395a4b4471c37655cf235f1d002ceb0dc0958b5c",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Solidity/commenting-out.sol": {
+    "title": "Trojan Source example Solidity/commenting-out.sol (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Solidity/commenting-out.sol",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 322,
+    "sha256": "5c6f32c68d60bd261db7d09ddbbdf4d1668af3560770b783f74f2d573373a637",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Solidity/early-return.sol": {
+    "title": "Trojan Source example Solidity/early-return.sol (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Solidity/early-return.sol",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 277,
+    "sha256": "1a76b1dca583a8859283856ac763e28fb899d2b3fbc8f7599fe4b4a745348940",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Solidity/homoglyph-function.sol": {
+    "title": "Trojan Source example Solidity/homoglyph-function.sol (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Solidity/homoglyph-function.sol",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 331,
+    "sha256": "1564b32d84dde540fd3ebb91df062f1a6d17da562d24b2358b5c91b065e4c928",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Solidity/invisible-function.sol": {
+    "title": "Trojan Source example Solidity/invisible-function.sol (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Solidity/invisible-function.sol",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 335,
+    "sha256": "339967a8ffcdaeebc75eb4fbe0a969d8bbead6a717840ac68802310e610c3ef8",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  },
+  "Solidity/stretched-string.sol": {
+    "title": "Trojan Source example Solidity/stretched-string.sol (nickboucher/trojan-source)",
+    "url": "https://raw.githubusercontent.com/nickboucher/trojan-source/e3dc153fcf465f4a84424ea874ff39be29adb1f7/Solidity/stretched-string.sol",
+    "revision": "e3dc153fcf465f4a84424ea874ff39be29adb1f7",
+    "fetched": "2026-10-18",
+    "size": 414,
+    "sha256": "f108b2e4f5a80f8a2a380103da70c89bd14e97109ae45b3a88aa4a6369e2366c",
+    "licence": "MIT (https://github.com/nickboucher/trojan-source/blob/main/LICENSE)"
+  }
+}

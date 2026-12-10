@@ -163,8 +163,10 @@ library with them skip until then.
 
 ## License
 
-MIT. See [LICENSE](LICENSE). The generated tables derive from Unicode data, distributed
-under the Unicode License v3: see [LICENSE-UNICODE](LICENSE-UNICODE).
+MIT. See [LICENSE](https://github.com/JaviLianes8/zerowidth/blob/main/LICENSE). The generated tables derive from Unicode data, distributed
+under the Unicode License v3: see [LICENSE-UNICODE](https://github.com/JaviLianes8/zerowidth/blob/main/LICENSE-UNICODE).
+
+[Usage guide](https://github.com/JaviLianes8/zerowidth/blob/main/GUIDE.md) | [Changelog](https://github.com/JaviLianes8/zerowidth/blob/main/CHANGELOG.md)
 
 ## Links
 

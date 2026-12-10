@@ -120,3 +120,30 @@ def test_bidi_refuses_the_scan_options(capsys: pytest.CaptureFixture[str]) -> No
 def test_strip_and_reveal_exit_zero_even_when_they_change_the_text() -> None:
     assert run(["strip"], "a\u200b".encode()) == (0, b"a")
     assert run(["reveal"], "a\u200b".encode())[0] == 0
+
+
+def test_invalid_arguments_are_not_echoed(capsys: pytest.CaptureFixture[str]) -> None:
+    token = "private-note"
+    with pytest.raises(SystemExit) as raised:
+        run(["reveal", "--style", token])
+    assert raised.value.code == 2
+    diagnostic = capsys.readouterr().err
+    assert "usage:" in diagnostic and "see --help" in diagnostic
+    assert token not in diagnostic
+
+
+def test_path_label_shows_nonprinting_characters_without_renaming(tmp_path: Path) -> None:
+    path = tmp_path / "co\u00adoperate.txt"
+    path.write_text("co\u00adoperate", encoding="utf-8")
+    status, out = run(["check", str(path)])
+    assert status == 1
+    assert b"co\\xadoperate.txt:1:3:" in out
+    assert f"{path.name}".encode() not in out
+
+
+def test_path_error_shows_nonprinting_characters(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    path = tmp_path / "co\u00adoperate.txt"
+    assert run(["check", str(path)]) == (2, b"")
+    assert r"co\xadoperate.txt" in capsys.readouterr().err

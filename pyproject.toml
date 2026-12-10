@@ -19,9 +19,7 @@ keywords = [
     "bidi",
     "trojan-source",
     "sanitize",
-    "homoglyph",
     "emoji",
-    "steganography",
 ]
 classifiers = [
     "Development Status :: 5 - Production/Stable",

@@ -23,6 +23,11 @@ def cut(text: str, limit: int = MESSAGE_LIMIT) -> str:
     return text if len(text) <= limit else text[:limit] + "..."
 
 
+def visible(text: str) -> str:
+    """Keep printable characters and make controls visible in a diagnostic label."""
+    return "".join(char if char.isprintable() else ascii(char)[1:-1] for char in text)
+
+
 def silence(stream: object) -> None:
     """Point ``stream``'s descriptor at the null device once its reader went away.
 
@@ -83,7 +88,7 @@ def write_text(stream: SupportsWrite[str] | None, text: str) -> bool:
 
 def error(message: str) -> None:
     """Report ``zerowidth: error: <message>`` on stderr, cut to ``MESSAGE_LIMIT``."""
-    write_text(sys.stderr, f"zerowidth: error: {cut(message)}\n")
+    write_text(sys.stderr, f"zerowidth: error: {cut(visible(message))}\n")
 
 
 class Parser(argparse.ArgumentParser):
@@ -92,7 +97,12 @@ class Parser(argparse.ArgumentParser):
     lost_output = False  # set when help or version text could not be written
 
     def error(self, message: str) -> NoReturn:
-        self.exit(2, f"{self.format_usage()}{self.prog}: error: {cut(message)}\n")
+        # argparse's message can include a copy of the value it rejected.
+        self.usage_error("invalid arguments (see --help)")
+
+    def usage_error(self, message: str) -> NoReturn:
+        """Show usage followed by a fixed message supplied by the command."""
+        self.exit(2, f"{self.format_usage()}{self.prog}: error: {message}\n")
 
     def exit(self, status: int = 0, message: str | None = None) -> NoReturn:
         if message:

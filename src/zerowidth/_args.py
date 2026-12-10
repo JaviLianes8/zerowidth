@@ -6,19 +6,28 @@ from typing import cast
 
 from ._chars import KINDS, Kind
 
-# Error messages quote at most this many characters of a value, so a huge or secret
-# argument is never echoed back in full.
-QUOTE_LIMIT = 40
+_BUILTIN_TYPE_LABELS = (
+    (bool, "bool"),
+    (int, "int"),
+    (float, "float"),
+    (str, "str"),
+    (bytes, "bytes"),
+    (bytearray, "bytearray"),
+    (type(None), "NoneType"),
+)
 
 
 def type_name(value: object) -> str:
-    """Return the name of ``value``'s real type, cut to ``QUOTE_LIMIT`` characters.
+    """Use a fixed label rather than a name supplied by the caller's class.
 
     >>> type_name(b"")
     'bytes'
     """
-    name = type(value).__name__
-    return name if len(name) <= QUOTE_LIMIT else name[:QUOTE_LIMIT] + "..."
+    actual = type(value)
+    for builtin, label in _BUILTIN_TYPE_LABELS:
+        if actual is builtin:
+            return label
+    return "object"
 
 
 def text_arg(text: object, what: str = "text") -> str:

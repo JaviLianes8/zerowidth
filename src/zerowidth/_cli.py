@@ -12,7 +12,7 @@ from typing import BinaryIO
 from . import __version__
 from ._bidi import unpaired_bidi
 from ._chars import KINDS
-from ._cli_io import Output, Parser, cut, error
+from ._cli_io import Output, Parser, error, visible
 from ._finding import Finding
 from ._reveal import reveal, strip_invisible
 from ._scan import scan
@@ -25,7 +25,7 @@ EPILOG = """examples:
 
 exit status: check gives 0 when nothing is found and 1 when something is; strip and
 reveal give 0; every command gives 2 on a usage or input error, and 1 when the reader
-of its output goes away early"""
+of its output goes away early, or 130 on keyboard interruption"""
 _LINE_END = re.compile(r"\r\n|\r|\n")
 # File names quoted in error messages are cut to this many characters.
 NAME_LIMIT = 80
@@ -65,7 +65,7 @@ def _parser() -> Parser:
 
 
 def _read(name: str, stdin: BinaryIO | None) -> str:
-    shown = cut(name, NAME_LIMIT)
+    shown = name if len(name) <= NAME_LIMIT else "..." + name[-(NAME_LIMIT - 3) :]
     try:
         if name == "-":
             if stdin is None:
@@ -75,7 +75,9 @@ def _read(name: str, stdin: BinaryIO | None) -> str:
             with open(name, "rb") as handle:
                 data = handle.read()
     except OSError as problem:
-        raise InputError(f"{shown}: {problem.strerror or type(problem).__name__}") from problem
+        raise InputError(f"{shown}: {problem.strerror or 'cannot read input'}") from problem
+    except ValueError as problem:
+        raise InputError(f"{shown}: invalid input path") from problem
     try:
         return data.decode("utf-8")
     except UnicodeDecodeError as problem:
@@ -103,14 +105,14 @@ def main(
     Usage errors, ``--help`` and ``--version`` end through ``SystemExit`` as with argparse.
     """
     parser = _parser()
-    args = parser.parse_args(argv)
-    if getattr(args, "bidi", False) and (
-        args.narrow or args.keep_emoji or args.keep_joiners or args.kind
-    ):
-        parser.error("--bidi checks bidi pairing only and takes no other option")
-    source = stdin if stdin is not None else getattr(sys.stdin, "buffer", None)
-    out = Output(stdout if stdout is not None else getattr(sys.stdout, "buffer", None))
     try:
+        args = parser.parse_args(argv)
+        if getattr(args, "bidi", False) and (
+            args.narrow or args.keep_emoji or args.keep_joiners or args.kind
+        ):
+            parser.usage_error("--bidi checks bidi pairing only and takes no other option")
+        source = stdin if stdin is not None else getattr(sys.stdin, "buffer", None)
+        out = Output(stdout if stdout is not None else getattr(sys.stdout, "buffer", None))
         return _run(args, source, out)
     except KeyboardInterrupt:
         return 130
@@ -137,7 +139,7 @@ def _run(args: argparse.Namespace, source: BinaryIO | None, out: Output) -> int:
         else:
             found = unpaired_bidi(text) if args.bidi else scan(text, **options)
             found_any = found_any or bool(found)
-            shown = "<stdin>" if name == "-" else name
+            shown = "<stdin>" if name == "-" else visible(name)
             for row in _rows(shown, text, found, args.bidi):
                 if not out.write(row):
                     break

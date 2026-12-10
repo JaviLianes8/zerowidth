@@ -1,5 +1,7 @@
 # zerowidth
 
+[![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
+
 Detect, reveal and strip zero-width and invisible characters in text: zero-width spaces
 and joiners, bidi controls, tag characters, variation selectors, fillers and every other
 default-ignorable character or non-visible format character of Unicode 18.0. Options

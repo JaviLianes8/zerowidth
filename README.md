@@ -37,7 +37,7 @@ strip_invisible("line one\tword\r\nline two")  # -> 'line one\tword\r\nline two'
 string, the code point, its kind, and `char`, `label` and `name` helpers.
 
 ```python
-item = scan("file\u202etxt.exe")[0]
+item = scan("Line\u202e \u0646\u0647\u202c")[0]
 (item.index, item.label, item.kind, item.name)  # -> (4, 'U+202E', 'bidi', 'RIGHT-TO-LEFT OVERRIDE')
 ```
 

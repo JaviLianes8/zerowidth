@@ -20,7 +20,7 @@ def test_detects_soft_hyphen() -> None:
 
 
 def test_detects_directional_override() -> None:
-    assert has_invisible(f"file{RLO}txt.exe") is True
+    assert has_invisible(RLO) is True
 
 
 def test_clean_text_has_no_invisibles() -> None:

@@ -91,10 +91,24 @@ def error(message: str) -> None:
     write_text(sys.stderr, f"zerowidth: error: {cut(visible(message))}\n")
 
 
+class PlainHelpFormatter(argparse.RawDescriptionHelpFormatter):
+    """Format help without checking terminal capabilities."""
+
+    def __init__(self, prog: str) -> None:
+        if sys.version_info >= (3, 14):
+            super().__init__(prog, color=False)
+        else:
+            super().__init__(prog)
+
+
 class Parser(argparse.ArgumentParser):
     """An argument parser with bounded errors that survives closed streams."""
 
     lost_output = False  # set when help or version text could not be written
+
+    def _get_formatter(self) -> argparse.HelpFormatter:
+        # Use the configured class without argparse's second color probe.
+        return self.formatter_class(prog=self.prog)
 
     def error(self, message: str) -> NoReturn:
         # argparse's message can include a copy of the value it rejected.

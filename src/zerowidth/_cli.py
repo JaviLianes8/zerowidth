@@ -12,7 +12,7 @@ from typing import BinaryIO
 from . import __version__
 from ._bidi import unpaired_bidi
 from ._chars import KINDS
-from ._cli_io import Output, Parser, error, visible
+from ._cli_io import Output, Parser, PlainHelpFormatter, error, visible
 from ._finding import Finding
 from ._reveal import reveal, strip_invisible
 from ._scan import scan
@@ -40,7 +40,7 @@ def _parser() -> Parser:
         prog="zerowidth",
         description="Check, strip or reveal zero-width and invisible characters (UTF-8 input).",
         epilog=EPILOG,
-        formatter_class=argparse.RawDescriptionHelpFormatter,
+        formatter_class=PlainHelpFormatter,
     )
     parser.add_argument("--version", action="version", version=f"zerowidth {__version__}")
     commands = parser.add_subparsers(dest="command", required=True)
@@ -49,7 +49,9 @@ def _parser() -> Parser:
         ("strip", "write the text without hidden characters to stdout"),
         ("reveal", "write the text with hidden characters shown as markers"),
     ):
-        sub = commands.add_parser(name, help=text, description=text)
+        sub = commands.add_parser(
+            name, help=text, description=text, formatter_class=PlainHelpFormatter
+        )
         sub.add_argument("files", nargs="*", metavar="FILE", help="files to read; '-' is stdin")
         sub.add_argument("--narrow", action="store_true", help="only the curated set")
         sub.add_argument("--keep-emoji", action="store_true", help="keep emoji sequences")
@@ -104,8 +106,8 @@ def main(
 
     Usage errors, ``--help`` and ``--version`` end through ``SystemExit`` as with argparse.
     """
-    parser = _parser()
     try:
+        parser = _parser()
         args = parser.parse_args(argv)
         if getattr(args, "bidi", False) and (
             args.narrow or args.keep_emoji or args.keep_joiners or args.kind

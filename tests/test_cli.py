@@ -3,11 +3,13 @@
 from __future__ import annotations
 
 import io
+import sys
 from pathlib import Path
 
 import pytest
 
 import zerowidth
+from zerowidth import _cli
 from zerowidth._cli import main
 
 
@@ -147,3 +149,26 @@ def test_path_error_shows_nonprinting_characters(
     path = tmp_path / "co\u00adoperate.txt"
     assert run(["check", str(path)]) == (2, b"")
     assert r"co\xadoperate.txt" in capsys.readouterr().err
+
+
+@pytest.mark.parametrize(
+    ("args", "status"),
+    [(["--help"], 1), (["--version"], 1), (["check", "--help"], 1), (["invalid"], 2)],
+)
+def test_closed_stdout_exit_status(
+    monkeypatch: pytest.MonkeyPatch, args: list[str], status: int
+) -> None:
+    with io.StringIO() as stdout:
+        stdout.close()
+        monkeypatch.setattr(sys, "stdout", stdout)
+        with pytest.raises(SystemExit) as raised:
+            run(args)
+    assert raised.value.code == status
+
+
+def test_interrupted_parser_setup_exits_130(monkeypatch: pytest.MonkeyPatch) -> None:
+    def interrupted() -> None:
+        raise KeyboardInterrupt
+
+    monkeypatch.setattr(_cli, "_parser", interrupted)
+    assert run(["check"]) == (130, b"")

@@ -56,8 +56,14 @@ class Output:
         """Write ``data``; return False once the output is lost."""
         if self.stream is None or self.lost:
             return False
+        pending = memoryview(data)
         try:
-            self.stream.write(data)
+            while pending:
+                written = self.stream.write(pending)
+                if written is None or not 0 < written <= len(pending):
+                    self.lost = True
+                    break
+                pending = pending[written:]
         except (OSError, ValueError):
             self.lost = True
             silence(self.stream)

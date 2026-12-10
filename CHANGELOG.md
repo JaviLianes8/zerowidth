@@ -11,6 +11,7 @@ All notable changes to this project are documented here. The format follows
 - Keep the 0.2.0 public names and use stable import paths for findings.
 - Validate finding fields and boolean options. Invalid option names are no longer echoed.
 - Use the embedded Unicode names for hidden characters independently of the Python version.
+- Complete partial CLI output writes and report failure when the stream stops accepting bytes.
 
 ## [0.2.0] - 2026-10-13
 

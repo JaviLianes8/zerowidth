@@ -1,4 +1,4 @@
-"""Bidi controls left open or closing nothing, the raw material of Trojan Source."""
+"""Report bidirectional formatting controls with no matching partner."""
 
 from __future__ import annotations
 

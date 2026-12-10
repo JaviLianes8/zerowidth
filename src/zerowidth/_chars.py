@@ -18,8 +18,7 @@ Kind = Literal[
 ]
 KINDS: tuple[Kind, ...] = get_args(Kind)
 
-# Code points that render with no glyph or zero advance width and are routinely used to
-# smuggle data into text or to defeat copy-paste and search. Each is listed by name so the
+# Code points that render with no glyph or zero advance width. Each is listed by name so the
 # set stays auditable and does not move with Unicode versions. Broad mode adds the
 # Unicode data on top of it (see ``is_hidden``); the braille blank is the one entry the
 # data does not cover, since it is a visible-width symbol that merely draws no dots.
@@ -63,7 +62,7 @@ _NAMED: dict[int, str] = {
     0xFFA0: "halfwidth hangul filler",
 }
 
-# The tag block: a well-known steganography channel. U+E0001 and U+E0020..U+E007F are Cf;
+# In the tag block, U+E0001 and U+E0020..U+E007F are Cf;
 # the rest of the block is reserved.
 _TAGS = range(0xE0000, 0xE0080)
 

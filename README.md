@@ -112,18 +112,18 @@ strip_invisible(persian, keep_joiners=True) == persian  # -> True
 strip_invisible("a\u200cb", keep_joiners=True)  # -> 'ab'
 ```
 
-### Trojan Source
+### Bidirectional pairing
 
-`unpaired_bidi` returns the bidi controls left open at the end of a paragraph (or of
-the text) and the closers that close nothing, matched the way UAX #9 does; an embedding
-that a PDI cuts short is reported too, since it never got its PDF. Those are the controls
-that make code or text display in a different order than it reads.
+`unpaired_bidi` reports directional formatting controls that remain open when a
+paragraph ends, or closers without a matching opener. It checks pairing, not visual
+order. An embedding cut short by an isolate closer is also reported if its own
+closer is missing.
 
 ```python
 from zerowidth import unpaired_bidi
 
-source = "/*\u202e } \u2066if (admin)\u2069 \u2066 */\n"
-[f.label for f in unpaired_bidi(source)]  # -> ['U+202E', 'U+2066']
+caption = "Label: \u2067\u0646\u0647\n"
+[f.label for f in unpaired_bidi(caption)]  # -> ['U+2067']
 ```
 
 ## Command line
